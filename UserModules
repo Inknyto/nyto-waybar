@@ -10,6 +10,6 @@
         "format-wifi": " {essid}",
         "format-disconnected": " Disconnected",
         "tooltip": false,
-        "on-click-right": "$HOME/.config/hypr/scripts/WaybarScripts.sh --nmtui"
+        "on-click": "kitty -e nmtui"
     }
 }

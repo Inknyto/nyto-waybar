@@ -1,0 +1,21 @@
+[2025-11-09 19:24:54.300] [info] Using configuration file /home/nyto/.config/waybar/config
+[2025-11-09 19:24:54.300] [info] Including resource file: $HOME/.config/waybar/Modules
+[2025-11-09 19:24:54.300] [info] Including resource file: $HOME/.config/waybar/ModulesWorkspaces
+[2025-11-09 19:24:54.301] [info] Including resource file: $HOME/.config/waybar/ModulesCustom
+[2025-11-09 19:24:54.301] [info] Including resource file: $HOME/.config/waybar/ModulesGroups
+[2025-11-09 19:24:54.302] [info] Including resource file: $HOME/.config/waybar/UserModules
+[2025-11-09 19:24:54.303] [info] Discovered appearance 'dark'
+[2025-11-09 19:24:54.321] [info] Using CSS file /home/nyto/.config/waybar/style.css
+
+(waybar:94641): Gtk-WARNING **: 19:24:54.322: Theme parsing error: style.css:354:17: Not using units is deprecated. Assuming 'px'.
+[2025-11-09 19:24:54.332] [warning] Failed to open bar ipc connection: Socket path is empty
+[2025-11-09 19:24:54.335] [warning] 'swap-icon-label' must be a bool.
+[2025-11-09 19:24:54.335] [info] Hyprland IPC starting
+[2025-11-09 19:24:54.341] [info] Loading persistent workspaces from Waybar config
+[2025-11-09 19:24:54.341] [info] Loading persistent workspaces from Hyprland workspace rules
+[2025-11-09 19:24:54.341] [info] Registering for Hyprland's 'windowtitlev2' events because a user-defined window rewrite rule uses the 'title' field.
+[2025-11-09 19:24:54.486] [info] Found device AT Translated Set 2 keyboard at '/dev/input/event2'
+[2025-11-09 19:24:54.524] [error] Failed to query power-profiles-daemon via dbus: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+
+** (waybar:94641): WARNING **: 19:24:54.533: Status Notifier Item with bus name ':1.14' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+[2025-11-09 19:24:54.693] [info] Bar configured (width: 1904, height: 38) for output: eDP-1

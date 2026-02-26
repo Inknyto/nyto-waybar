@@ -9,7 +9,7 @@
     "network#wifi-name": {
         "format-wifi": " {essid}",
         "format-disconnected": " Disconnected",
-        "tooltip": false,
+        "tooltip": true,
         "on-click": "kitty -e nmtui"
     }
 }
